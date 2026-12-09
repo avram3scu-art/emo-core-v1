@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-08T22:39:13+00:00",
+ "built_at": "2026-12-09T00:11:08+00:00",
  "edge_rule_counts": {
   "F1_eq_time_distance": 604,
   "F2_iso3_hazard_window": 13,
@@ -715,7 +715,8 @@
   "2026-10|DR|W=no source": 2,
   "2026-10|DR|stage4": 2,
   "2026-10|EQ|A=no source": 3,
-  "2026-10|EQ|B=not yet": 2,
+  "2026-10|EQ|B=absent": 1,
+  "2026-10|EQ|B=not yet": 1,
   "2026-10|EQ|B=present": 1,
   "2026-10|EQ|C=not yet": 3,
   "2026-10|EQ|D=not yet": 1,
@@ -787,10 +788,10 @@
   "2026-12|FL|stage4": 2
  },
  "source_days_lost": {
-  "cems": 0,
-  "gdacs": 2,
-  "ifrc_go": 0,
-  "usgs": 0
+  "cems": 1,
+  "gdacs": 3,
+  "ifrc_go": 1,
+  "usgs": 1
  },
  "version": "mirror-0.1"
 }
