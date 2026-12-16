@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T15:23:09+00:00",
+ "built_at": "2026-12-16T20:26:39+00:00",
  "edge_rule_counts": {
   "F1_eq_time_distance": 709,
   "F1_eq_time_distance|tie": 1,
@@ -802,7 +802,7 @@
   "2026-11|TC|B=not yet": 2,
   "2026-11|TC|C=not yet": 2,
   "2026-11|TC|D=not yet": 2,
-  "2026-11|TC|R=not yet": 1,
+  "2026-11|TC|R=absent": 1,
   "2026-11|TC|R=present": 1,
   "2026-11|TC|W=present": 2,
   "2026-11|TC|stage1": 1,
