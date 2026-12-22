@@ -1,14 +1,14 @@
 {
- "built_at": "2026-12-21T21:44:26+00:00",
+ "built_at": "2026-12-22T06:14:38+00:00",
  "edge_rule_counts": {
-  "F1_eq_time_distance": 774,
+  "F1_eq_time_distance": 788,
   "F1_eq_time_distance|tie": 1,
-  "F2_iso3_hazard_window": 15,
+  "F2_iso3_hazard_window": 16,
   "K3_event_id": 15
  },
  "evidence_class": "infrastructure",
- "ingestion_runs_read": 55,
- "last_ingestion_run": "2026-12-21T061342Z",
+ "ingestion_runs_read": 56,
+ "last_ingestion_run": "2026-12-22T061340Z",
  "note": "Counts only (LOOP_CARD_PROTOCOL \u00a711). No per-event card is published until written reuse terms from GDACS (EC legal notice) and IFRC GO are recorded.",
  "safe_aggregate": {
   "2003-05|None|A=no source": 1,
